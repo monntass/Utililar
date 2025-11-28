@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>UtiliLar - Fale conosco</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container topbar-content">
+      <span>Fale conosco: (11) 99999-9999 • WhatsApp: (11) 99999-9999</span>
+      <span class="topbar-links">
+        <a href="#">Minha conta</a>
+        <a href="#">Meus pedidos</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo-area">
+        <div class="logo-icon">
+  <img src="img/logo.jpg" alt="UtiliLar" class="logo-img">
+</div>
+        <div class="logo-texts">
+          <a href="index.html" class="logo-title">UTILILAR</a>
+          <span class="logo-subtitle">Utilidades em geral para sua casa</span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="produtos.php" class="nav-link">Produtos</a>
+        <a href="carrinho.html" class="nav-link">Carrinho</a>
+        <a href="sobre.html" class="nav-link">Sobre</a>
+        <a href="scrum.html" class="nav-link">Scrum</a>
+        <a href="contato.html" class="nav-link active">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="carrinho.html" class="cart-link">
+          Meu carrinho <span class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="section section-soft">
+    <div class="container">
+
+      <div class="section-header">
+        <div>
+          <h2>Fale conosco</h2>
+          <p>Envie sua dúvida, sugestão ou feedback sobre a UtiliLar.</p>
+        </div>
+      </div>
+
+      <div class="contact-wrapper">
+        <!-- LADO ESQUERDO: TEXTO -->
+        <div class="contact-info">
+          <h3>Estamos aqui para ajudar 💬</h3>
+          <p>
+            Preencha o formulário ao lado que retornaremos o contato o mais rápido possível.
+          </p>
+
+          <ul class="contact-list">
+            <li><strong>E-mail:</strong> atendimento@utililar.com.br</li>
+            <li><strong>Telefone:</strong> (11) 99999-9999</li>
+            <li><strong>Horário:</strong> Segunda a sexta, das 9h às 18h</li>
+          </ul>
+        </div>
+
+        <!-- LADO DIREITO: FORMULÁRIO -->
+        <div class="contact-card">
+          <form class="contact-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!'); this.reset();">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="assunto">Assunto</label>
+              <input type="text" id="assunto" name="assunto" placeholder="Ex.: Dúvida sobre um produto" />
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2025 UtiliLar - Utilidades em geral. Todos os direitos reservados.</p>
+      <p class="footer-mini">
+        Página de contato criada para o projeto acadêmico de e-commerce.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
